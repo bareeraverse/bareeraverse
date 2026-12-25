@@ -1,18 +1,31 @@
-## Hi there, I'm Bareera 👋
-I'm a 3rd year BSc Computer Science student.  
-I love working on AI, Flutter apps, web development, and mental health tech projects.
+# Hi there, I'm Bareera Ayub 👋
 
-I am currently working on:
+🎓 **Computer Science Student | Software Developer**
 
-- 🎯 "Pack Your Bag" app with weather + Google Maps integration using Flutter
-- 💻 AI project: Interview Scheduler using CSP and Priority
-- ✨ Blog: [Blur to Clarity]((https://blurtocalrity.online/)) on mental health
+I'm a Computer Science student , with a passion for building software applications, exploring new technologies, and solving real-world problems. My main focus is on Game Development now and i am pursuing it.
 
-🛠️ Languages & Tools:  
-- Flutter & Dart  
-- Python (AI / ML)  
-- Java (Android)  
-- HTML/CSS/JavaScript  
-- Git & GitHub
+I enjoy working across backend development, mobile applications, and game development.
 
+### 🚀 What I'm Working On
 
+- 🎮 **Unity Game Development:** Building 2D and 3D games using Unity and C#.
+- 💻 **Backend Development:** Developing REST APIs using Python, Django REST Framework, and Flask.
+- 📱 **Mobile Development:** Building applications with Flutter and Dart.
+- 🌱 Exploring game development for mobile and web platforms.
+
+### 🛠️ Languages & Technologies
+
+- **Game Development:** Unity
+- **Languages:** Python, C#, Dart
+- **Backend:** Django REST Framework, Flask, REST APIs
+- **Mobile Development:** Flutter
+- **Tools:** Git, GitHub, Postman
+
+### 🎮 Featured Projects
+
+- 🍉 **FruitMerge** – A 2D fruit-merging game developed with Unity.
+- 🔪 **Knives-Out** – A 3D knife-hitting game developed with Unity.
+
+---
+
+✨ Always learning, building, and exploring new possibilities!
