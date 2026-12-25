@@ -6,7 +6,7 @@ I'm a Computer Science student , with a passion for building software applicatio
 
 I enjoy working across backend development, mobile applications, and game development.
 
-### 🚀 What I'm Working On
+### 🚀 What I'm Familiar With
 
 - 🎮 **Unity Game Development:** Building 2D and 3D games using Unity and C#.
 - 💻 **Backend Development:** Developing REST APIs using Python, Django REST Framework, and Flask.
