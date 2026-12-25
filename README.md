@@ -1,4 +1,4 @@
-# Hi there, I'm Bareera Ayub 👋
+# Hi there, I'm Bareera👋
 
 🎓 **Computer Science Student | Software Developer**
 
